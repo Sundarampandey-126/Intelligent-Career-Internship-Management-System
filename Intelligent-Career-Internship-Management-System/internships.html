@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CareerBridge career and internship workspace"><title>Opportunity Hub | CareerBridge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body data-page="internships">
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">CB</span><span>Career<span class="brand-accent">Bridge</span></span></a>
+<button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button><nav class="main-nav" id="mainNav">
+<a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="internships.html">Internships</a><a href="career.html">Career Planner</a><a href="resume.html">Resume Studio</a><a href="about.html">About</a></nav>
+<div class="nav-actions"><a class="btn btn-ghost btn-small" href="profile.html">My Profile</a></div></header>
+<main class="page-main"><section class="page-hero section-shell"><div class="eyebrow"><span class="pulse-dot"></span> CAREERBRIDGE WORKSPACE</div><h1>Find your next opportunity</h1><p>Explore sample listings, filter by category and track the opportunities you want to pursue.</p></section>
+
+<section class="section-shell content-section"><div class="toolbar-row"><div><span class="eyebrow">OPPORTUNITY EXPLORER</span><h2>Explore sample opportunities</h2><p class="muted-copy">These are demonstration listings for project use, not verified live vacancies.</p></div><span class="status-pill status-live">Demo data</span></div>
+<div class="filter-panel"><label class="search-field">⌕ <input id="jobSearch" type="search" placeholder="Search role, company or skill..."></label><select id="categoryFilter" aria-label="Filter by category"><option value="all">All categories</option><option>Development</option><option>Data</option><option>Design</option><option>Marketing</option><option>Support</option></select><select id="typeFilter" aria-label="Filter by type"><option value="all">All types</option><option>Internship</option><option>Training</option><option>Entry Level</option></select><button class="btn btn-outline" id="clearFilters">Clear filters</button></div>
+<div class="results-line"><span id="resultCount">0 opportunities</span><span>Save listings to your dashboard</span></div><div id="jobGrid" class="job-grid"></div>
+</section>
+
+</main><footer class="site-footer"><div class="section-shell footer-inner"><a class="brand" href="index.html"><span class="brand-mark">CB</span><span>Career<span class="brand-accent">Bridge</span></span></a><p>Intelligent Career & Internship Management System</p><div><a href="about.html">About</a><a href="contact.html">Contact</a><span>© <span id="year"></span> CareerBridge</span></div></div></footer>
+<script src="js/data.js"></script><script src="js/app.js"></script></body></html>
